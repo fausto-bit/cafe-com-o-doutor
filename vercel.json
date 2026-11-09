@@ -2,6 +2,16 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/artigo/plano-de-acao-anti-alzheimer",
+      "destination": "/artigos/minha-mae-teve-alzheimer/",
+      "permanent": true
+    },
+    {
+      "source": "/artigo/plano-de-acao-anti-alzheimer/",
+      "destination": "/artigos/minha-mae-teve-alzheimer/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
